@@ -66,21 +66,6 @@ Whether you are starting in software engineering or leveling up into cloud infra
   <img src="public/brand-showcase.png" alt="CoreWave IT Light and Dark Brand Lockups and Color Palette" width="100%" />
 </p>
 
-### Repository Structure
-
-```text
-.
-├── public/                 # Tracked visual assets used in documentation & web
-│   ├── hero-banner.png
-│   ├── learning-tracks.png
-│   ├── learning-flow.png
-│   ├── brand-showcase.png
-│   └── cw-badge.png
-├── s1/                     # Local source logo pack (excluded via .gitignore)
-├── .gitignore
-└── README.md
-```
-
 ---
 
 <p align="center">
