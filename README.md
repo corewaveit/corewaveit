@@ -4,7 +4,8 @@
 
 <h1 align="center">CoreWave IT</h1>
 <p align="center">
-  <strong>Hands-on IT &amp; Software Engineering Education Built Around Real-World Building.</strong>
+  <strong>Learn • Innovate • Elevate</strong><br />
+  <sub>Hands-on IT &amp; Software Engineering Education Built Around Real-World Building.</sub>
 </p>
 
 <p align="center">
@@ -71,5 +72,5 @@ Whether you are starting in software engineering or leveling up into cloud infra
 <p align="center">
   <img src="public/cw-badge.png" alt="CoreWave IT Emblem" width="48" />
   <br />
-  <sub><strong>CoreWave IT</strong> · Learn. Build. Ship.</sub>
+  <sub><strong>CoreWave IT</strong> · Learn • Innovate • Elevate</sub>
 </p>
